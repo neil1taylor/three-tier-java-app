@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: three-tier-java-app
-          image: .dkr.ecr.ap-south-1.amazonaws.com/three-tier-java-app:649e45c89269afc448d4a241f946ede43f7a3f95
+          image: .dkr.ecr.ap-south-1.amazonaws.com/three-tier-java-app:5926ea818c3318a1dc0b8bd8826aa8efd4afdf1c
 
           ports:
             - containerPort: 8080
